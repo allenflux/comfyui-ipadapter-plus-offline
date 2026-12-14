@@ -1,4 +1,4 @@
-# ComfyUI\_IPAdapter\_plus · 接线图册
+# IPAdapter Plus · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `IPAdapter`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 3 项"] -->|必填| N
-    B["attn_mask · MASK"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,17 +41,7 @@ flowchart LR
 
 工作流标识 `IPAdapterAdvanced`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Advanced"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Advanced · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -85,17 +65,7 @@ flowchart LR
 
 工作流标识 `IPAdapterBatch`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Batch (Adv.)"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Batch (Adv.) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,17 +89,7 @@ flowchart LR
 
 工作流标识 `IPAdapterPreciseComposition`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Precise Composition"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Precise Composition · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,17 +113,7 @@ flowchart LR
 
 工作流标识 `IPAdapterPreciseCompositionBatch`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Precise Composition Batch"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Precise Composition Batch · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -187,17 +137,7 @@ flowchart LR
 
 工作流标识 `IPAdapterPreciseStyleTransfer`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Precise Style Transfer"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Precise Style Transfer · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,17 +161,7 @@ flowchart LR
 
 工作流标识 `IPAdapterPreciseStyleTransferBatch`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Precise Style Transfer Batch"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Precise Style Transfer Batch · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -255,17 +185,7 @@ flowchart LR
 
 工作流标识 `IPAdapterUnifiedLoader`　·　菜单 `ipadapter`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Unified Loader"]
-    A["model · MODEL<br/>preset · COMBO"] -->|必填| N
-    B["ipadapter · IPADAPTER"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>ipadapter · IPADAPTER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Unified Loader · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -281,17 +201,7 @@ flowchart LR
 
 工作流标识 `IPAdapterClipVisionEnhancer`　·　菜单 `ipadapter/dev`
 
-```mermaid
-flowchart LR
-    N["IPAdapter ClipVision Enhancer"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 7 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter ClipVision Enhancer · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -317,17 +227,7 @@ flowchart LR
 
 工作流标识 `IPAdapterClipVisionEnhancerBatch`　·　菜单 `ipadapter/dev`
 
-```mermaid
-flowchart LR
-    N["IPAdapter ClipVision Enhancer Batch"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 7 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter ClipVision Enhancer Batch · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

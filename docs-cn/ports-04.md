@@ -1,4 +1,4 @@
-# ComfyUI\_IPAdapter\_plus · 接线图册
+# IPAdapter Plus · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)
 
@@ -18,17 +18,7 @@
 
 工作流标识 `IPAdapterTiledBatch`　·　菜单 `ipadapter/tiled`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Tiled Batch"]
-    A["model · MODEL<br/>ipadapter · IPADAPTER<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 6 项"] -->|必填| N
-    B["image_negative · IMAGE<br/>attn_mask · MASK<br/>clip_vision · CLIP_VISION"] -->|可选| N
-    N -->|输出| Z["MODEL<br/>tiles · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Tiled Batch · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,15 +45,7 @@ flowchart LR
 
 工作流标识 `IPAdapterCombineWeights`　·　菜单 `ipadapter/utils`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Combine Weights"]
-    A["weights_1 · FLOAT<br/>weights_2 · FLOAT"] -->|必填| N
-    N -->|输出| Z["weights · FLOAT<br/>count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Combine Weights · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -78,17 +60,7 @@ flowchart LR
 
 工作流标识 `IPAdapterNoise`　·　菜单 `ipadapter/utils`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Noise"]
-    A["type · COMBO<br/>strength · FLOAT<br/>blur · INT"] -->|必填| N
-    B["image_optional · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Noise · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +76,7 @@ flowchart LR
 
 工作流标识 `PrepImageForClipVision`　·　菜单 `ipadapter/utils`
 
-```mermaid
-flowchart LR
-    N["Prep Image For ClipVision"]
-    A["image · IMAGE<br/>interpolation · COMBO<br/>crop_position · COMBO<br/>sharpening · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prep Image For ClipVision · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,17 +92,7 @@ flowchart LR
 
 工作流标识 `IPAdapterWeights`　·　菜单 `ipadapter/weights`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Weights"]
-    A["weights · STRING<br/>timing · COMBO<br/>frames · INT<br/>start_frame · INT<br/>另有 4 项"] -->|必填| N
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["weights · FLOAT<br/>weights_invert · FLOAT<br/>total_frames · INT<br/>image_1 · IMAGE<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Weights · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,17 +118,7 @@ flowchart LR
 
 工作流标识 `IPAdapterWeightsFromStrategy`　·　菜单 `ipadapter/weights`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Weights From Strategy"]
-    A["weights_strategy · WEIGHTS_STRATEGY"] -->|必填| N
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["weights · FLOAT<br/>weights_invert · FLOAT<br/>total_frames · INT<br/>image_1 · IMAGE<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Weights From Strategy · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -193,15 +137,7 @@ flowchart LR
 
 工作流标识 `IPAdapterPromptScheduleFromWeightsStrategy`　·　菜单 `ipadapter/weights`
 
-```mermaid
-flowchart LR
-    N["Prompt Schedule From Weights Strategy"]
-    A["weights_strategy · WEIGHTS_STRATEGY<br/>prompt · STRING"] -->|必填| N
-    N -->|输出| Z["prompt_schedule · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Schedule From Weights Strategy · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
